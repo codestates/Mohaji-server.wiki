@@ -1,0 +1,1 @@
+![img](https://github.com/codestates/Mohaji-client/blob/master/IMG/DB%20schema.png)
